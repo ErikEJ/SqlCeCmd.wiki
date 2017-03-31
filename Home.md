@@ -47,11 +47,12 @@ Changes the database options. Specify connection string for new database options
 - LCID
 - Encryption mode
 - Case Sensitive
+
 All other SqlCeConnection.ConnectionString tokens are ignored
 
 Sample usage: 
 
-sqlcecmd –d "Data Source=C:\mydb.sdf" -z "Data Source=;Password=secret123;Case sensitive=true;"
+`sqlcecmd –d "Data Source=C:\mydb.sdf" -z "Data Source=;Password=secret123;Case sensitive=true;"`
 
 **Query Execution Options**
 
