@@ -53,13 +53,16 @@ Sample usage:
 
 sqlcecmd –d "Data Source=C:\mydb.sdf" -z "Data Source=;Password=secret123;Case sensitive=true;"
 
-**Query Execution Options **
+**Query Execution Options**
 
 -q " cmdline query " 
+
 Executes a single query. Cannot be used with the –z, -i or -e options.
 Use quotation marks around the query, as shown in the following example. 
 At the command prompt, type:
-sqlcecmd -d "Data Source=c:\mydb.sdf" -q "SELECT FirstName, LastName FROM Contact WHERE LastName LIKE 'Whi%'" 
+
+`sqlcecmd -d "Data Source=c:\mydb.sdf" -q "SELECT FirstName, LastName FROM Contact WHERE LastName LIKE 'Whi%'"`
+
 sqlcecmd -d "Data Source=c:\mydb.sdf" -q "SELECT TOP 5 FirstName FROM Contact" 
 
 **Input/Output Options** 
