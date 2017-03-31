@@ -31,16 +31,16 @@ Check for updates at: http://sqlcecmd.codeplex.com
 
 ## Command-line Options 
 
--d connection_string 
+**-d** _connection_string_ 
 
 The SQL Compact connection string to be used. For connection string syntax, see http://msdn.microsoft.com/en-us/library/system.data.sqlserverce.sqlceconnection.connectionstring.aspx. This parameter is required.
 
--e engine_command
+**-e** _engine_command_
 
 Runs the specified SqlCeEngine command against the database: Create, Upgrade, Shrink, Compact,  Repair. 
 Cannot be used with the –z, -i or -q options.
  
--z database options 
+**-z** _database options_ 
 
 Changes the database options. Specify connection string for new database options. Cannot be used with the –q, -i or -e options. The following tokens are valid:
 - Password
